@@ -14,7 +14,7 @@
   "dependencies": {
     "@fortawesome/free-brands-svg-icons": "7.3.1",
     "@tailwindcss/vite": "4.3.4",
-    "astro": "7.4.7",
+    "astro": "7.4.14",
     "tailwindcss": "4.3.4"
   },
   "devDependencies": {
